@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   LayoutDashboard,
   BookOpen,
@@ -7,7 +7,6 @@ import {
   BarChart3,
   Users,
   Bell,
-  Search,
   PlayCircle,
 } from 'lucide-react';
 
